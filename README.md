@@ -1,6 +1,6 @@
-# ☁️ AWS Certified Developer Associate (DVA-C02)
+# ☁️ AWS Certified Developer Associate (DVA-C03)
 
-Curso completo em **português brasileiro** preparatório para a certificação **AWS Certified Developer - Associate (DVA-C02)**.
+Curso completo em **português brasileiro** preparatório para a certificação **AWS Certified Developer - Associate (DVA-C03)**, a versão em vigor desde 1º de dezembro de 2026.
 
 > **💡 Sobre os roteiros de lab**
 > Os roteiros práticos (`roteiro.md`) incluem os comandos nos dois principais ambientes:
@@ -60,24 +60,27 @@ secao_N_nome_do_tema/
 | 3  | ⚡ AWS Lambda: Computação Serverless | 9 | 5 |
 | 4  | 🌐 API Gateway | 7 | 4 |
 | 5  | 🗄️ DynamoDB para Desenvolvedores | 9 | 4 |
-| 6  | 💾 Armazenamento: S3 & ElastiCache | 6 | 2 |
+| 6  | 💾 Armazenamento: S3 & ElastiCache | 7 | 2 |
 | 7  | 📨 Mensageria & Integração de Aplicações | 8 | 4 |
-| 8  | 🐳 Containers na AWS | 6 | 4 |
+| 8  | 🐳 Containers na AWS | 8 | 4 |
 | 9  | 🚀 CI/CD na AWS | 8 | 5 |
 | 10 | 📦 Infrastructure as Code | 7 | 2 |
 | 11 | 🔒 Segurança para Desenvolvedores | 9 | 5 |
 | 12 | 📊 Monitoramento, Logging e Debug | 7 | 3 |
 | 13 | 🖥️ EC2, ECS & Elastic Beanstalk | 4 | 2 |
-| 14 | 🧩 Serviços Complementares | - | - |
-| 15 | 🎯 Sobre o Exame | 2 | - |
+| 14 | 🧩 Serviços Complementares | 6 | - |
+| 15 | 🤖 IA para Desenvolvedores (novidades do DVA-C03) | 9 | - |
+| 16 | 🎯 Sobre o Exame | 2 | - |
 
 ---
 
-## 🎓 Domínios do Exame DVA-C02
+## 🎓 Domínios do Exame DVA-C03
 
 | Domínio | Peso |
 |---------|:----:|
-| 🛠️ Desenvolvimento com serviços AWS | 32% |
+| 🛠️ Desenvolvimento com serviços da AWS | 30% |
 | 🔐 Segurança | 26% |
-| 🚢 Deployment | 24% |
-| 🔍 Troubleshooting e Otimização | 18% |
+| 🚢 Teste e implantação | 22% |
+| 🔍 Solução de problemas e otimização | 22% |
+
+> **O que mudou do DVA-C02 para o DVA-C03:** a base se mantém, e entram o uso de IA no desenvolvimento, a segurança de serviços de IA (tarefa nova) e alguns fundamentos reforçados. A seção 15 reúne a IA; as aulas novas sem IA estão junto dos assuntos que completam (CloudFront assinado na seção 6, ECR e implantação em contêineres na seção 8, Data Firehose na seção 14).

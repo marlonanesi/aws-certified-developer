@@ -117,3 +117,6 @@ samconfig.toml
 .env
 secrets.json
 credentials
+
+# ─── Material interno do instrutor (não vai para o GitHub) ───────────────────
+instrutor/
